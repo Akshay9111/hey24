@@ -1,0 +1,63 @@
+{
+  "navigation": [
+		{
+			"title": "About",
+			"url": "http://www.example.com/about"
+		},
+		{
+			"title": "Projects",
+			"url": "http://www.example.com/portfolio"
+		},
+		{
+			"title": "Contact",
+			"url": "http://www.example.com/contact"
+		}
+	],
+  "hero": {
+    "name": "Akshay Dahat",
+    "subtitle": "I'm the Frontend Developer."
+  },
+  "about": {
+    "title": "About me",
+    "image": "/images/akshaydahatlnkd1.png",
+    "primary": "I'm Akshay Dahat, a Frontend Developer with intuitive problem-solving skills. With 3 years of hands-on experience in React, Redux, and JavaScript, building clean and maintainable web applications.",
+    "secondary": "I'm always looking forward to learning new technology and tools which can help me reduce the overall work complexity.",
+    "resume": "/akshaydahatfrontend3yoe.pdf"
+  },
+  "projects": {
+    "title": "Projects",
+    "projects": [
+      {
+        "title": "Type Speed",
+        "description": "Want to know how fast you type? Take a 1-minute test, compare your WPM score with the average, and boost your speed with daily practice. Improve accuracy, build confidence, and master the keyboard with fun online exercises.",
+        "url": "https://typespedddd.netlify.app/",
+        "github": "http://www.example.com/github",
+        "image": "/images/typewriter-file.jpg"
+      },
+      {
+				"title": "Dashboard",
+				"description": "An admin dashboard with access to key data, reports, and KPIs in one place. It offers an at-a-glance overview with the option to drill into details, helping users track performance, improve efficiency, and make smarter decisions.",
+				"url": "http://www.example.com/project2",
+        "github": "http://www.example.com/github",
+				"image": "/images/adminpanel.png"
+			},
+      {
+				"title": "Project 3",
+				"description": "If the project was collaborative, reflect it in this description, that will demonstrate communication and/or leadership skills. Additionally, if you made use of the mastery of a second language, it will reflect on you professionalism.",
+				"url": "http://www.example.com/project3",
+        "github": "http://www.example.com/github",
+				"image": "/images/placeholder-700x350.png"
+			}
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "description": "This is where you can describe about your contact. The more you describe about your contact, the more chances you have!",
+    "formId": "your-form-id"
+  },
+  "footer": {
+		"linkedin": "",
+		"twitter": "",
+		"github": ""
+	}
+}
